@@ -1,0 +1,8 @@
+{
+  "name": "AURA Real Estate",
+  "description": "A luxury real estate website template with advanced property search and elegant styling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
